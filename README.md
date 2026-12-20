@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/terminal.svg" alt="Merve Bağışlar — Software Engineer · Antalya" width="100%" />
+  <img src="./assets/terminal-card.svg" alt="Merve Bağışlar — Software Engineer · Antalya" width="100%" />
 </p>
 
 ### now
