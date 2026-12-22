@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" width="600" height="270" role="img" aria-label="Flyway — Focus sessions as flights: pick a route, take off, keep a flight log. Native iOS, Flutter Android.">
+  <title>Flyway</title>
+  <defs><pattern id="d" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(75)"><circle cx="4.0" cy="4.0" r="2.6" fill="#1257a8"/></pattern><clipPath id="c"><circle cx="538" cy="104" r="38"/></clipPath></defs>
+  <rect x="1" y="1" width="598" height="268" rx="18" fill="#151517" stroke="#2c2c30" stroke-width="2"/>
+  <path d="M1 50 H599" stroke="#2c2c30" stroke-width="2"/>
+  <text x="26" y="32" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#9a9894">~/projects/flyway</text>
+  <rect x="455.4" y="15" width="120.6" height="22" rx="11" fill="none" stroke="#f5b74a" stroke-opacity="0.55"/>
+  <circle cx="468.4" cy="26" r="3.5" fill="#f5b74a"/>
+  <text x="477.4" y="30.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#f5b74a">in progress</text>
+  <g clip-path="url(#c)"><rect x="500" y="66" width="76" height="76" fill="url(#d)"/></g>
+  <g font-family="'Helvetica Neue', Helvetica, Arial, system-ui, sans-serif" font-size="40" font-weight="800" letter-spacing="-1.5">
+    <text x="27" y="113" fill="#1257a8" opacity="0.9">Flyway</text>
+    <text x="30" y="110" fill="#f0338c">Flyway</text>
+  </g>
+  <text x="30" y="150" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#c9c7c3">Focus sessions as flights: pick a route, take off,</text><text x="30" y="176" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#c9c7c3">keep a flight log. Native iOS, Flutter Android.</text>
+  <path d="M30 214 H570" stroke="#2c2c30" stroke-width="1.5" stroke-dasharray="3 5"/>
+  <text x="30" y="243" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#8b8b90">swift · swiftui · flutter · go · postgresql · redis</text>
+</svg>

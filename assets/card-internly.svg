@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" width="600" height="270" role="img" aria-label="Internly — Backend matching interns with companies: search, applications, subscriptions, idempotent payments.">
+  <title>Internly</title>
+  <defs><pattern id="d" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(75)"><circle cx="4.0" cy="4.0" r="2.6" fill="#1257a8"/></pattern><clipPath id="c"><circle cx="538" cy="104" r="38"/></clipPath></defs>
+  <rect x="1" y="1" width="598" height="268" rx="18" fill="#151517" stroke="#2c2c30" stroke-width="2"/>
+  <path d="M1 50 H599" stroke="#2c2c30" stroke-width="2"/>
+  <text x="26" y="32" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#9a9894">~/projects/internly</text>
+  <rect x="446.8" y="15" width="129.2" height="22" rx="11" fill="none" stroke="#7aa7ff" stroke-opacity="0.55"/>
+  <circle cx="459.8" cy="26" r="3.5" fill="#7aa7ff"/>
+  <text x="468.8" y="30.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7aa7ff">side project</text>
+  <g clip-path="url(#c)"><rect x="500" y="66" width="76" height="76" fill="url(#d)"/></g>
+  <g font-family="'Helvetica Neue', Helvetica, Arial, system-ui, sans-serif" font-size="40" font-weight="800" letter-spacing="-1.5">
+    <text x="27" y="113" fill="#1257a8" opacity="0.9">Internly</text>
+    <text x="30" y="110" fill="#f0338c">Internly</text>
+  </g>
+  <text x="30" y="150" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#c9c7c3">Backend matching interns with companies: search,</text><text x="30" y="176" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#c9c7c3">applications, subscriptions, idempotent payments.</text>
+  <path d="M30 214 H570" stroke="#2c2c30" stroke-width="1.5" stroke-dasharray="3 5"/>
+  <text x="30" y="243" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#8b8b90">c# · asp.net core 8 · ef core · postgresql · redis</text>
+</svg>
